@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>星艦•永劫歸航｜免費下載 Windows 版</title>
-<meta name="description" content="擲出躍遷晶，把沿路的星收進船裡，用所剩不多的燃料飛回家。打開地圖，可以從你的船一路退到整個宇宙。免費，Windows 10／11，下載後雙擊就能玩。">
+<meta name="description" content="擲出躍遷晶，把沿路的星收進船裡，用所剩不多的燃料飛回家。引爆老掉的星，讓火推著你的船走。免費，Windows 10／11，下載後雙擊就能玩。">
 <meta property="og:title" content="星艦•永劫歸航">
 <meta property="og:description" content="用所剩不多的燃料，飛回家。免費的 Windows 單人太空遊戲。">
 <meta property="og:type" content="website">
@@ -76,12 +76,12 @@ footer p{max-width:60em;margin-bottom:.6em}
 </style>
 </head>
 <body>
-<nav><div class="in"><b>星艦•永劫歸航</b><a href="#play">玩什麼</a><a href="#map">地圖</a><a href="#kun">鯤</a><a href="#echo">回光</a><a href="#keys">操作</a><a class="go" href="#get">下載</a></div></nav>
+<nav><div class="in"><b>星艦•永劫歸航</b><a href="#play">玩什麼</a><a href="#fire">劫火</a><a href="#map">地圖</a><a href="#kun">鯤</a><a href="#echo">回光</a><a href="#keys">操作</a><a class="go" href="#get">下載</a></div></nav>
 
 <header class="hero">
-<video id="reel" autoplay muted loop playsinline poster="img/hero.jpg" aria-label="實機畫面：鏡頭從一艘船一路往後退，經過航道、七個星域、銀河、星系群、宇宙網，最後看到整個宇宙"><source src="img/reel.mp4" type="video/mp4"></video>
+<video id="reel" autoplay muted loop playsinline poster="img/hero.jpg" aria-label="實機畫面：一顆紅色的星在船後面爆開，火一顆接一顆追上來；整個星域燒光之後變成一張白紙，在紙上種下四顆星，夜從星裡滲出來"><source src="img/reel.mp4" type="video/mp4"></video>
 <div class="in"><div><h1><small>星艦　STARSHIP KALPA</small>永劫歸航</h1><p>用所剩不多的燃料，飛回家。</p></div>
-<a class="btn" href="https://github.com/Salmon-AIGC/StarshipKalpa/releases/download/v0.4.0/StarshipKalpa.exe">免費下載 <small>Windows 10／11・536 MB・雙擊就能玩</small></a></div>
+<a class="btn" href="https://github.com/Salmon-AIGC/StarshipKalpa/releases/download/v0.5.0/StarshipKalpa.exe">免費下載 <small>Windows 10／11・542 MB・雙擊就能玩</small></a></div>
 </header>
 
 <main>
@@ -92,8 +92,19 @@ footer p{max-width:60em;margin-bottom:.6em}
 <div class="row"><img src="img/meet.jpg" width="1600" height="900" alt="訊號處遇到另一艘船，畫面上有幾個選擇" loading="lazy"><div class="t"><h3>有人在喊你</h3><p>停在訊號上，會遇到別的船。有的要燃料，有的給燃料。你給過的，後來都算數。</p></div></div>
 </section>
 
+<section id="fire">
+<div class="wide"><img src="img/nova.jpg" width="1600" height="900" alt="長庚號往前飛，後面的星正在爆開，一圈發光的火環追上來" loading="lazy"></div>
+<div class="sec in" style="padding-top:clamp(30px,4vw,60px)">
+<h2>0.5 版《劫火》：點一把火，然後快走</h2>
+<p>停在一顆老掉的星上，把爐子裡的熱倒進去。它撐不過下一手。旁邊的老星會跟著爆，一顆接一顆。</p>
+<div class="row"><img src="img/fuse.jpg" width="1600" height="900" alt="躍遷之前的預覽：會爆的星套著橘色的圈，上方的尺畫出火會燒到哪裡，寫著爆四顆" loading="lazy"><div class="t"><h3>火會推著你走</h3><p>爆炸追上你的船，就帶你一段，不燒燃料。會爆幾顆、燒到哪、會不會燒掉補給站，飛之前全部畫給你看。</p></div></div>
+<div class="row"><img src="img/blank.jpg" width="1600" height="900" alt="一張白紙，中間一筆墨圓和一艘墨色的船，圓上滴了紅、黃、藍的顏料，右邊寫著空劫" loading="lazy"><div class="t"><h3>燒到門，就什麼都沒有了</h3><p>門沒了，不用付錢。只剩一張白紙，和你手上的晶。把星一顆一顆種回去。</p></div></div>
+<div class="row"><img src="img/sown.jpg" width="1600" height="900" alt="飛行畫面：航道上有一顆特別亮的星，旁邊寫著第幾趟種的" loading="lazy"><div class="t"><h3>你種的星，一直都在</h3><p>以後每一趟飛到那裡，都看得到它，比別的星亮四倍。別的船靠它認路，不知道是誰種的。</p></div></div>
+</div>
+</section>
+
 <section id="map">
-<div class="wide"><img src="img/universe.jpg" width="1600" height="900" alt="整個宇宙是一顆球，紫色的絲線織成網，外面套著一圈金色的刻度，正中央標著你在這裡" loading="lazy"></div>
+<div class="wide"><video muted loop playsinline controls preload="none" poster="img/universe.jpg" style="width:100%;aspect-ratio:16/9;object-fit:cover" aria-label="實機畫面：鏡頭從一艘船一路往後退，經過航道、七個星域、銀河、星系群、宇宙網，最後看到整個宇宙"><source src="img/map.mp4" type="video/mp4"></video></div>
 <div class="sec in" style="padding-top:clamp(30px,4vw,60px)">
 <h2>0.4 版《大千》：按 M，一路退到整個宇宙</h2>
 <p>從你的船開始，中間不切畫面。航道、七個星域、銀河、星系群、宇宙網。外面還有什麼，地圖上寫「尚無資料」，要自己飛出來。</p>
@@ -143,13 +154,13 @@ footer p{max-width:60em;margin-bottom:.6em}
 <section class="in two" style="padding-bottom:clamp(60px,9vw,130px)">
 <div id="keys"><h2>操作</h2>
 <table><thead><tr><th>動作</th><th>鍵盤滑鼠</th><th>手把</th></tr></thead><tbody>
-<tr><td>選晶</td><td>1～5，或直接點</td><td>左右選，A 確定</td></tr><tr><td>躍遷</td><td>空白鍵</td><td>X</td></tr><tr><td>重鑄</td><td>R</td><td>B</td></tr><tr><td>工坊</td><td>Tab</td><td>Y</td></tr><tr><td>地圖</td><td>M，滾輪縮放</td><td>Back，扳機縮放</td></tr><tr><td>暫停</td><td>Esc</td><td>Start</td></tr><tr><td>全螢幕</td><td>F11</td><td></td></tr></tbody></table>
+<tr><td>選晶</td><td>1～5，或直接點</td><td>左右選，A 確定</td></tr><tr><td>躍遷</td><td>空白鍵</td><td>X</td></tr><tr><td>重鑄</td><td>R</td><td>B</td></tr><tr><td>工坊</td><td>Tab</td><td>Y</td></tr><tr><td>點火</td><td>F</td><td>RB</td></tr><tr><td>地圖</td><td>M，滾輪縮放</td><td>Back，扳機縮放</td></tr><tr><td>暫停</td><td>Esc</td><td>Start</td></tr><tr><td>全螢幕</td><td>F11</td><td></td></tr></tbody></table>
 <p style="margin-top:1em">第一次飛，領航的司辰會一步一步教。</p></div>
 <div id="get"><h2>下載</h2>
-<ol><li>下載 <b>StarshipKalpa.exe</b>（536 MB），直接雙擊。不用安裝，不用連網路。</li><li>Windows 可能跳出「Windows 已保護您的電腦」，因為遊戲沒有買數位簽章。確定檔案是從這裡下載的，再按「其他資訊」、「仍要執行」。</li></ol>
-<a class="btn" href="https://github.com/Salmon-AIGC/StarshipKalpa/releases/download/v0.4.0/StarshipKalpa.exe">免費下載 0.4 版</a>
+<ol><li>下載 <b>StarshipKalpa.exe</b>（542 MB），直接雙擊。不用安裝，不用連網路。</li><li>Windows 可能跳出「Windows 已保護您的電腦」，因為遊戲沒有買數位簽章。確定檔案是從這裡下載的，再按「其他資訊」、「仍要執行」。</li></ol>
+<a class="btn" href="https://github.com/Salmon-AIGC/StarshipKalpa/releases/download/v0.5.0/StarshipKalpa.exe">免費下載 0.5 版</a>
 <p style="margin-top:1.2em">需要 64 位元的 Windows 10 或 11、支援 Vulkan 的顯示卡、8 GB 記憶體。目前只在一台 Intel 內建顯示卡的筆電上測過。遇到問題請<a href="https://github.com/Salmon-AIGC/StarshipKalpa/issues">開一個 issue</a>，附上顯示卡型號。</p>
-<p>畫面有強光和閃爍，對閃光敏感的人請先問過醫師。設定裡可以關掉震動。</p></div>
+<p>畫面有強光和閃爍，對閃光敏感的人請先問過醫師。設定裡關掉「畫面震動」，爆炸的閃光也會變弱。</p></div>
 </section>
 </main>
 
