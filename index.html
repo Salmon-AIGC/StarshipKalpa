@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>星艦•永劫歸航｜免費下載 Windows 版</title>
+<meta name="description" content="擲出躍遷晶，把沿路的星收進船裡，用所剩不多的燃料飛回家。以前的每一趟，會飛在你旁邊。免費，Windows 10／11，下載後雙擊就能玩。">
+<meta property="og:title" content="星艦•永劫歸航">
+<meta property="og:description" content="用所剩不多的燃料，飛回家。免費的 Windows 單人太空遊戲。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://salmon-aigc.github.io/StarshipKalpa/">
+<meta property="og:image" content="https://salmon-aigc.github.io/StarshipKalpa/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0807">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@600;900&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0a0807;--up:#14100d;--bone:#f1e8d4;--dim:#b3a78f;--gold:#e0ae62;--hot:#ff7a4d;--blue:#8fbcff;--line:rgb(224 174 98/.28);--serif:"Noto Serif TC","PMingLiU",serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--bone);font:17px/1.75 "Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+img,video,canvas{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.in{width:min(1240px,100% - max(10vw,36px));margin-inline:auto}
+h2{font:900 clamp(32px,4.8vw,62px)/1.16 var(--serif);margin:0 0 .5em;text-wrap:balance}
+h3{font:900 clamp(23px,2.4vw,32px)/1.25 var(--serif);margin:0 0 .4em}
+p{margin:0 0 1em;max-width:33em;color:var(--dim)}
+nav{position:sticky;top:0;z-index:5;background:rgb(10 8 7/.94);border-bottom:1px solid var(--line)}
+nav .in{display:flex;align-items:center;gap:4px;min-height:56px}
+nav b{font:900 19px/1 var(--serif);margin-right:auto;white-space:nowrap}
+nav a{text-decoration:none;padding:12px;font-size:16px;white-space:nowrap}
+nav a:hover{color:var(--gold)}
+nav a.go{background:var(--gold);color:#1a0f04;font-weight:700;align-self:stretch;display:flex;align-items:center;padding-inline:20px}
+nav a.go:hover{background:#f2c57f;color:#1a0f04}
+.hero{position:relative}
+.hero video{width:100%;height:min(calc(100svh - 56px),62vw);min-height:460px;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:62%;background:linear-gradient(transparent,rgb(10 8 7/.72) 55%,var(--bg));pointer-events:none}
+.hero .in{position:absolute;inset:auto 0 clamp(20px,4vw,54px);z-index:1;display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px 40px}
+h1{margin:0;font:900 clamp(56px,11vw,176px)/1.02 var(--serif);letter-spacing:.01em;white-space:nowrap}
+h1 small{display:block;font:600 clamp(17px,1.9vw,27px)/1.5 var(--serif);letter-spacing:.06em;color:var(--gold)}
+.hero p{font-size:clamp(18px,1.8vw,24px);color:var(--bone);margin:.5em 0 0}
+.btn{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px;background:var(--gold);color:#1a0f04;text-decoration:none;padding:15px 28px 16px;font-weight:700;font-size:21px;line-height:1.35}
+.btn small{font-size:15px}
+.btn:hover{background:#f2c57f}
+.sec{padding-block:clamp(60px,9vw,140px)}
+.row{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:20px clamp(24px,4vw,64px);align-items:center;margin-top:clamp(34px,5vw,76px)}
+.row:nth-child(odd){grid-template-columns:minmax(0,4fr) minmax(0,7fr)}
+.row:nth-child(odd) .t{order:-1}
+.row img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.wide{position:relative}
+.wide img{width:100%;aspect-ratio:21/9;object-fit:cover;object-position:50% 40%}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px clamp(22px,3vw,48px);margin:clamp(26px,3vw,44px) 0 0}
+.three dt{font:900 24px/1.3 var(--serif);color:var(--gold);padding-top:14px;border-top:1px solid var(--line)}
+.three dd{margin:.4em 0 0;color:var(--dim)}
+.ring{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(24px,5vw,80px);align-items:center}
+.ring canvas{width:100%;aspect-ratio:1;cursor:pointer}
+.ring button{font-family:inherit;font-weight:700;font-size:19px;line-height:1.3;color:var(--bone);background:transparent;border:1px solid var(--gold);padding:13px 24px;cursor:pointer}
+.ring button:hover{background:rgb(224 174 98/.16)}
+.six{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 14px;margin:0;padding:0}
+.six figure{margin:0}
+.six img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.six figcaption{padding-top:10px;color:var(--dim);line-height:1.5}
+.six b{font:900 21px/1.4 var(--serif);color:var(--bone);display:block}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px clamp(28px,6vw,96px)}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:11px 14px 11px 0;border-top:1px solid var(--line);font-weight:400;vertical-align:top}
+th{color:var(--dim)}thead th{border-top:0;color:var(--gold);font-weight:700}
+ol{margin:0 0 1.4em;padding-left:1.4em;color:var(--dim)}li{margin-bottom:.6em}li b,p b{color:var(--bone)}
+footer{border-top:1px solid var(--line);padding-block:34px 60px;font-size:15px}
+footer p{max-width:60em;margin-bottom:.6em}
+@media(max-width:820px){nav a:not(.go){display:none}.row,.row:nth-child(odd),.ring,.two{grid-template-columns:minmax(0,1fr)}.row:nth-child(odd) .t{order:0}.three,.six{grid-template-columns:minmax(0,1fr)}.wide img{aspect-ratio:16/10}h1{font-size:19vw}.hero::after{height:84%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="in"><b>星艦•永劫歸航</b><a href="#play">玩什麼</a><a href="#echo">回光</a><a href="#keys">操作</a><a class="go" href="#get">下載</a></div></nav>
+
+<header class="hero">
+<video id="reel" autoplay muted loop playsinline poster="img/hero.jpg" aria-label="實機畫面：擲出躍遷晶往前飛，旁邊有光做的船一起飛，最後長出一圈蓮瓣一樣的年輪"><source src="img/reel.mp4" type="video/mp4"></video>
+<div class="in"><div><h1><small>星艦　STARSHIP KALPA</small>永劫歸航</h1><p>用所剩不多的燃料，飛回家。</p></div>
+<a class="btn" href="https://github.com/Salmon-AIGC/StarshipKalpa/releases/download/v0.2.0/StarshipKalpa.exe">免費下載 <small>Windows 10／11・497 MB・雙擊就能玩</small></a></div>
+</header>
+
+<main>
+<section class="sec in" id="play">
+<h2>擲出去的點數，就是你能飛多遠</h2>
+<div class="row"><img src="img/echo.jpg" width="1600" height="900" alt="第一星域餘燼帶：長庚號停在一顆金色的星旁邊，前面的星排成一條往左彎的航道" loading="lazy"><div class="t"><h3>選幾顆，飛幾光年</h3><p>沿路的星全部收成光。一顆一顆飛，省燃料。疊起來飛會共鳴，光翻好幾倍，也燒得快。</p></div></div>
+<div class="row"><div class="t"><h3>星門在往後退</h3><p>過門要付光，光不夠就拿燃料補。每過一道門，簽一條星約，這一趟的規則就多一條。從幾十光滾到幾十億，常常只差一手。</p></div><img src="img/gate.jpg" width="1600" height="900" alt="巨大的星門立在航道盡頭" loading="lazy"></div>
+<div class="row"><img src="img/meet.jpg" width="1600" height="900" alt="訊號處遇到另一艘船，畫面上有幾個選擇" loading="lazy"><div class="t"><h3>有人在喊你</h3><p>停在訊號上，會遇到別的船。有的要燃料，有的給燃料。你給過的，後來都算數。</p></div></div>
+</section>
+
+<section id="echo">
+<div class="wide"><img src="img/escort.jpg" width="1600" height="900" alt="脈衝迴廊裡，好幾艘橘紅色、光做的船排在主角的船旁邊一起飛" loading="lazy"></div>
+<div class="sec in" style="padding-top:clamp(30px,4vw,60px)">
+<h2>0.2 版《回光》：以前的每一趟，會飛在你旁邊</h2>
+<p>飛過的路線不會消失。下一趟，它變成一艘光做的船，照著你上次的走法，一手一手往前飛。</p>
+<dl class="three"><div><dt>回光</dt><dd>停在以前停過的星，光更多。</dd></div><div><dt>重疊</dt><dd>跟以前的自己，同一手停在同一顆。鏡頭會拉到一個儀器上沒有的角度。</dd></div><div><dt>同行</dt><dd>找到以前漂流的那艘，它會跟上來，一直飛到這趟結束。</dd></div></dl>
+</div>
+</section>
+
+<section class="in ring" style="padding-bottom:clamp(60px,9vw,140px)">
+<canvas id="ring" width="1200" height="1200" role="img" aria-label="第 0 趟的年輪：二十幾片大小不同的蓮瓣圍成一圈，中間有一顆藍色的小點"></canvas>
+<div><h2>每一趟長成一圈，每一圈是一首歌</h2><p>一片花瓣是一手。飛得越遠，花瓣越寬，音越高。玩越久，標題畫面那顆恆星後面的光輪就越滿。</p><p>左邊這一圈是第 0 趟。第一次打開遊戲，它就在那裡了。</p><button id="sing" type="button">聽它唱</button></div>
+</section>
+
+<section class="sec in" style="padding-top:0">
+<h2>七個星域</h2>
+<div class="six">
+<figure><img src="img/pulse.jpg" width="1600" height="900" alt="脈衝迴廊" loading="lazy"><figcaption><b>脈衝迴廊</b>有東西在數拍子。每第四手，光兩倍。</figcaption></figure>
+<figure><img src="img/shards.jpg" width="1600" height="900" alt="碎環：帶環的巨行星" loading="lazy"><figcaption><b>碎環</b>一顆行星放棄了形狀。</figcaption></figure>
+<figure><img src="img/silent.jpg" width="1600" height="900" alt="無聲海：幾乎全黑的星域" loading="lazy"><figcaption><b>無聲海</b>只看得見前面六顆星。</figcaption></figure>
+<figure><img src="img/horizon.jpg" width="1600" height="900" alt="事件視界：黑洞" loading="lazy"><figcaption><b>事件視界</b>光也有回不來的時候。</figcaption></figure>
+<figure><img src="img/ruin.jpg" width="1600" height="900" alt="遺構：拆了一半的戴森球" loading="lazy"><figcaption><b>遺構</b>有人想把太陽關起來。</figcaption></figure>
+<figure><img src="img/top.jpg" width="1600" height="900" alt="從航道正上方往下看，十圈蓮瓣形的年輪" loading="lazy"><figcaption><b>？</b>這個角度，儀器上沒有。</figcaption></figure>
+</div>
+</section>
+
+<section class="in two" style="padding-bottom:clamp(60px,9vw,130px)">
+<div id="keys"><h2>操作</h2>
+<table><thead><tr><th>動作</th><th>鍵盤滑鼠</th><th>手把</th></tr></thead><tbody>
+<tr><td>選晶</td><td>1～5，或直接點</td><td>左右選，A 確定</td></tr><tr><td>躍遷</td><td>空白鍵</td><td>X</td></tr><tr><td>重鑄</td><td>R</td><td>B</td></tr><tr><td>工坊</td><td>Tab</td><td>Y</td></tr><tr><td>暫停</td><td>Esc</td><td>Start</td></tr><tr><td>全螢幕</td><td>F11</td><td></td></tr></tbody></table>
+<p style="margin-top:1em">第一次飛，領航的司辰會一步一步教。</p></div>
+<div id="get"><h2>下載</h2>
+<ol><li>下載 <b>StarshipKalpa.exe</b>（497 MB），直接雙擊。不用安裝，不用連網路。</li><li>Windows 可能跳出「Windows 已保護您的電腦」，因為遊戲沒有買數位簽章。確定檔案是從這裡下載的，再按「其他資訊」、「仍要執行」。</li></ol>
+<a class="btn" href="https://github.com/Salmon-AIGC/StarshipKalpa/releases/download/v0.2.0/StarshipKalpa.exe">免費下載 0.2 版</a>
+<p style="margin-top:1.2em">需要 64 位元的 Windows 10 或 11、支援 Vulkan 的顯示卡、8 GB 記憶體。目前只在一台 Intel 內建顯示卡的筆電上測過。遇到問題請<a href="https://github.com/Salmon-AIGC/StarshipKalpa/issues">開一個 issue</a>，附上顯示卡型號。</p>
+<p>畫面有強光和閃爍，對閃光敏感的人請先問過醫師。設定裡可以關掉震動。</p></div>
+</section>
+</main>
+
+<footer><div class="in"><p>遊戲用 <a href="https://godotengine.org">Godot Engine</a> 製作。畫面、模型、音樂、音效和故事都是自己做的。完整授權在 <a href="LICENSES.txt">LICENSES.txt</a>。</p><p><a href="https://github.com/Salmon-AIGC/StarshipKalpa/releases">所有版本</a>　<a href="https://github.com/Salmon-AIGC/StarshipKalpa">GitHub</a>　<a href="https://salmon-aigc.github.io/AfterLastTrain/">同作者的《末班車之後》</a></p></div></footer>
+
+<script>
+// 第 0 趟：跟遊戲裡同一份路線、同一種畫法
+(()=>{
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;if(still){const v=document.getElementById('reel');v.removeAttribute('autoplay');v.pause();v.controls=true}
+const K=[2,3,3,0,2,3,1,2,3,4,0,0,1,3,2,0,4,1,2,2,0,3,1,1],P=[[5,9,16,20,27,31,38,43,46],[4,11,17,22,30,35,42,49,58,64,71,77,80],[6,12,15,23,29,33]],M=[1,2,1.5,3,2.2,1],C=['125,180,255','232,244,255','255,182,72','255,106,74','185,140,255'];
+const H=[];let base=0,j=0;P.forEach((L,g)=>{let a=0;L.forEach(b=>{H.push({a:base+a,b:base+b,g,k:K[j%24],hot:Math.min(1,Math.log(M[j%6]*(j%5?1:4))/Math.log(40))});a=b;j++});base+=a});
+const tot=base,sp=Math.PI*2*.86,cv=document.getElementById('ring'),x=cv.getContext('2d'),R0=300,W=190,ang=v=>-Math.PI/2+v/tot*sp;let play=still?99:0,seen=still;
+const pt=(A,r)=>[600+Math.cos(A)*r,600+Math.sin(A)*r];
+function leaf(A,B,h,u,wd,col,fill){const m=(A+B)/2,hw=(B-A)/2,N=22,L=[];for(let s=0;s<=N;s++){const v=1-Math.pow(1-s/N,1.7),w=Math.pow(1-v,.58)*(1+.42*v);L.push([v,w])}
+ const q=[...L.map(([v,w])=>pt(m-hw*w,R0+h*v)),...L.slice().reverse().map(([v,w])=>pt(m+hw*w,R0+h*v))],n=Math.max(2,Math.ceil(q.length*u));x.beginPath();q.slice(0,n).forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));if(fill&&u>=1){x.fillStyle=fill;x.fill()}x.strokeStyle=col;x.lineWidth=wd;x.stroke()}
+function draw(t){x.globalCompositeOperation='source-over';x.clearRect(0,0,1200,1200);x.globalCompositeOperation='lighter';
+ x.strokeStyle='rgba(224,174,98,.55)';x.lineWidth=2;for(const r of[575,560]){x.beginPath();x.arc(600,600,r,0,7);x.stroke()}for(let i=0;i<64;i++){const A=i/64*Math.PI*2,p=pt(A,560),q=pt(A,i%8?567:583);x.beginPath();x.moveTo(...p);x.lineTo(...q);x.stroke()}
+ x.beginPath();x.arc(600,600,96,0,7);x.stroke();for(let i=0;i<99;i++){const A=i/99*Math.PI*2;x.beginPath();x.moveTo(...pt(A,96));x.lineTo(...pt(A,104));x.stroke()}
+ let g=x.createRadialGradient(600,600,0,600,600,60);g.addColorStop(0,'rgba(215,232,255,1)');g.addColorStop(.18,'rgba(120,170,255,.6)');g.addColorStop(1,'rgba(80,130,255,0)');x.fillStyle=g;x.fillRect(520,520,160,160);
+ H.forEach((o,i)=>{const u=Math.min(1,Math.max(0,play-i));if(!u)return;const A=ang(o.a),B=ang(o.b),arc=(B-A)*R0,h=Math.min(arc*.95+W*.16,W*.92)+W*.42*o.hot,fl=Math.max(0,1-(play-i-1)*.7)*(play<H.length+2?1:0);
+  if(i){const c=H[i-1];leaf(ang((c.a+o.a)/2),ang((o.a+o.b)/2),Math.min(arc*1.1+W*.25,W*1.3),u,1.4,'rgba(255,190,110,.26)')}
+  leaf(A,B,h,u,2.2,`rgba(255,${206+30*o.hot},${140+80*o.hot},${.62+.3*o.hot})`,`rgba(${C[o.k]},${.05+.12*o.hot+.30*fl})`);if(u>=1)leaf(A+(B-A)*.17,B-(B-A)*.17,h*.86,1,1,'rgba(255,205,140,.24)');leaf(A,B,-h*.3,u,1.2,'rgba(255,190,110,.3)');
+  x.beginPath();x.arc(600,600,R0,A,A+(B-A)*u);x.strokeStyle='rgba(255,200,120,.75)';x.lineWidth=3;x.stroke();
+  if(u>=1){const[p,q]=pt(B,R0),r=24+46*o.hot+50*fl;g=x.createRadialGradient(p,q,0,p,q,r);g.addColorStop(0,'rgba(255,255,255,.95)');g.addColorStop(.12,`rgba(${C[o.k]},.7)`);g.addColorStop(1,`rgba(${C[o.k]},0)`);x.fillStyle=g;x.fillRect(p-r,q-r,2*r,2*r)}})}
+let T0=0,times=[],go=false;function plan(u){let t=0;times=H.map(o=>{const n=o.b-o.a,d=(n<=3?1:n<=8?2:3)*u,s=[t,d];t+=d;return s})}
+function tick(){const t=(performance.now()-T0)/1000;let i=times.findIndex(([s,d])=>t<s+d);play=i<0?H.length+(t-times.at(-1)[0]-times.at(-1)[1])*2:i+Math.min(1,Math.max(0,(t-times[i][0])/(times[i][1]*.8)));draw();if(play<H.length+3)requestAnimationFrame(tick);else{play=99;draw();go=false}}
+function start(u){if(go)return;go=true;plan(u);T0=performance.now()+60;tick()}
+let ac;function sing(){if(go)return;ac=ac||new AudioContext();ac.resume();const S=[0,3,5,7,10],D=146.83*450/440,out=ac.createGain(),dl=ac.createDelay(1),fb=ac.createGain();out.gain.value=.5;dl.delayTime.value=.31;fb.gain.value=.34;out.connect(ac.destination);out.connect(dl);dl.connect(fb);fb.connect(dl);fb.connect(ac.destination);start(.21);
+ const note=(t,semi,v,len,ty)=>{const o=ac.createOscillator(),g=ac.createGain();o.type=ty;o.frequency.value=D*Math.pow(2,semi/12);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.006);g.gain.exponentialRampToValueAtTime(.0004,t+len);o.connect(g).connect(out);o.start(t);o.stop(t+len)};
+ const n0=ac.currentTime+.06;let pg=-1;H.forEach((o,i)=>{const n=Math.min(13,o.b-o.a-1),s=12+S[n%5]+12*Math.floor(n/5),t=n0+times[i][0];note(t,s,.30,1.9,'triangle');note(t,s+12,.09,.9,'sine');if(o.g!==pg||i%5===0){pg=o.g;const r=[0,-4,3][o.g];note(t,r-12,.34,3.4,'sine');note(t,r,.14,2.6,'triangle')}});
+ const e=n0+times.at(-1)[0]+times.at(-1)[1];note(e,14,.34,3.6,'triangle');note(e,-12,.36,4,'sine')}
+document.getElementById('sing').onclick=sing;cv.onclick=sing;draw();
+if(!still)new IntersectionObserver((es,ob)=>{if(es[0].isIntersecting&&!seen){seen=true;ob.disconnect();start(.1)}},{threshold:.35}).observe(cv)
+})()
+</script>
+</body>
+</html>
