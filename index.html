@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>星艦•永劫歸航 version. β｜免費下載 Windows 版</title>
-<meta name="description" content="輸入你的生日，看你出生那一刻的光今晚走到哪一顆星。免費的 Windows 單人太空遊戲，下載後雙擊就能玩。">
-<meta property="og:title" content="星艦•永劫歸航 version. β">
-<meta property="og:description" content="你出生的那一刻，有一道光往外走。今晚它走到哪一顆星？">
+<title>星艦•永劫歸航 version. γ｜免費下載 Windows 版</title>
+<meta name="description" content="先別動滑鼠。看那顆骰子。有人從螢幕裡面敲玻璃。免費的 Windows 單人太空遊戲，下載後雙擊就能玩。">
+<meta property="og:title" content="星艦•永劫歸航 version. γ">
+<meta property="og:description" content="先別動滑鼠。看那顆骰子。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://salmon-aigc.github.io/StarshipKalpa/">
-<meta property="og:image" content="https://salmon-aigc.github.io/StarshipKalpa/img/og_b.jpg">
+<meta property="og:image" content="https://salmon-aigc.github.io/StarshipKalpa/img/og_g.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0a0807">
 <link rel="icon" href="img/icon.png">
@@ -35,13 +35,8 @@ nav a{text-decoration:none;padding:12px;font-size:16px;white-space:nowrap}
 nav a:hover{color:var(--gold)}
 nav a.go{background:var(--gold);color:#1a0f04;font-weight:700;align-self:stretch;display:flex;align-items:center;padding-inline:20px}
 nav a.go:hover{background:#f2c57f;color:#1a0f04}
-.hero{position:relative}
-.hero video{width:100%;height:min(calc(100svh - 56px),62vw);min-height:460px;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:auto 0 0;height:62%;background:linear-gradient(transparent,rgb(10 8 7/.72) 55%,var(--bg));pointer-events:none}
-.hero .in{position:absolute;inset:auto 0 clamp(20px,4vw,54px);z-index:1;display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px 40px}
 h1{margin:0;font:900 clamp(56px,11vw,176px)/1.02 var(--serif);letter-spacing:.01em;white-space:nowrap}
 h1 small{display:block;font:600 clamp(17px,1.9vw,27px)/1.5 var(--serif);letter-spacing:.06em;color:var(--gold)}
-.hero p{font-size:clamp(18px,1.8vw,24px);color:var(--bone);margin:.5em 0 0}
 .btn{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px;background:var(--gold);color:#1a0f04;text-decoration:none;padding:15px 28px 16px;font-weight:700;font-size:21px;line-height:1.35}
 .btn small{font-size:15px}
 .btn:hover{background:#f2c57f}
@@ -97,8 +92,6 @@ nav.toc a{padding:10px 0;font:900 clamp(20px,2vw,27px)/1.3 var(--serif);color:va
 .born #sky{opacity:0;transition:opacity 1.6s}.born.on #sky{opacity:1}.born.flat #sky{display:none}
 .born::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgb(5 6 10/.62));transition:opacity .8s;pointer-events:none}.born.fly::after{opacity:0}
 .askbox{position:absolute;inset:auto 0 clamp(26px,5vh,60px);z-index:1;transition:opacity .5s}
-.askbox h1{font-size:clamp(48px,7.4vw,118px);text-shadow:0 2px 30px rgb(0 0 0/.7)}
-.askbox h1 small{font-size:clamp(15px,1.5vw,21px)}.askbox h1 .ver{display:inline-block;margin:0 0 0 .7em;font-size:clamp(16px,1.7vw,25px)}
 .q{font:900 clamp(25px,2.9vw,44px)/1.3 var(--serif);color:var(--bone);margin:clamp(16px,3.4vh,40px) 0 .35em;text-shadow:0 1px 14px #000}
 .ymd{display:flex;flex-wrap:wrap;align-items:end;gap:12px clamp(12px,1.6vw,26px)}
 .ymd label{display:flex;align-items:baseline;gap:8px;font:600 clamp(20px,2vw,28px)/1 var(--serif);color:var(--gold)}
@@ -112,21 +105,65 @@ nav.toc a{padding:10px 0;font:900 clamp(20px,2vw,27px)/1.3 var(--serif);color:va
 #bx{top:14px;right:16px;width:48px;height:48px;font-size:21px;color:var(--bone);background:rgb(5 6 10/.45);border:0;cursor:pointer}#bx:hover{color:var(--gold)}
 .born.fly{position:fixed;inset:0;height:100dvh;min-height:0;z-index:50}.born.fly .askbox{opacity:0;visibility:hidden}.born.fly #bx,.born.done .acts{opacity:1;visibility:visible}
 html.flying{overflow:hidden}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+nav.top{transition:background .4s,border-color .4s,opacity .5s}.atop nav.top{background:transparent;border-color:transparent}.hush.atop nav.top{opacity:.1}
+.shore{position:relative;height:100svh;min-height:600px;margin-top:-57px;overflow:hidden;background:#050406 url(img/g_web.jpg) 50%/cover;isolation:isolate}
+.shore canvas{position:absolute;inset:0;width:100%;height:100%;max-width:none;opacity:0;transition:opacity .9s}.shore.gl canvas{opacity:1}#so{pointer-events:none}.shore:focus{outline:0}
+.sbox{position:absolute;inset:auto 0 clamp(30px,7vh,76px);z-index:1}.shore.gl [data-ink]{opacity:0;transition:opacity 0s .9s}
+.sbox h1{font-size:clamp(56px,8.2vw,136px)}.sbox h1 small{font-size:clamp(15px,1.5vw,21px)}.sbox h1 .ver{font-size:clamp(18px,1.9vw,29px)}
+.sbox .q{margin:clamp(18px,3.6vh,42px) 0 .5em;min-height:1.3em}.two2{display:flex;flex-wrap:wrap;gap:12px}.two2 .btn{border:0;font-family:inherit;cursor:pointer;font-size:19px}.two2 .line{text-decoration:none}
+#sx{position:absolute;z-index:3;top:14px;right:16px;width:48px;height:48px;font-size:21px;color:var(--bone);background:rgb(5 6 10/.45);border:0;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .8s}#sx:hover{color:var(--gold)}
+#sc,#st{position:absolute;z-index:2;inset:auto 0 auto;margin:0 auto;max-width:none;text-align:center;pointer-events:none;opacity:0;font-family:var(--serif);font-weight:900;color:var(--bone);text-wrap:balance;padding-inline:20px}
+#sc{bottom:clamp(16px,4.2vh,46px);font-size:clamp(21px,2.3vw,36px);line-height:1.4;text-shadow:0 0 5px #000,0 0 18px #000,0 0 34px #000;transition:opacity .5s}#sc.on{opacity:1}
+#st{top:50%;transform:translateY(-50%);font-size:clamp(44px,6.4vw,104px);line-height:1.1;text-shadow:0 2px 26px #000,0 0 60px rgb(0 0 0/.8)}
+.shore.fly{cursor:none;position:fixed;inset:0;height:100dvh;min-height:0;margin:0;z-index:50;touch-action:none;user-select:none}.shore.fly .sbox{pointer-events:none}.shore.fly #sx{opacity:1;visibility:visible}
 .pitch{border-block:1px solid var(--line);background:var(--up)}.pitch .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 40px;padding-block:26px}.pitch p{margin:0;color:var(--bone);font-size:19px;max-width:30em}
 .greek .was{font-size:clamp(56px,7vw,110px);font-weight:900;line-height:1;color:var(--gold);text-decoration:none}
 .reel{width:100%;aspect-ratio:16/9;background:#000;margin-bottom:clamp(14px,2vw,30px)}
 @media(max-width:820px){.greek{flex-wrap:wrap}.greek .rest{flex-basis:100%}.say{grid-template-columns:minmax(0,1fr)}.film{grid-template-columns:repeat(2,minmax(0,1fr))}nav.toc a:not(.go){display:block}}
-@media(max-width:820px){nav a:not(.go){display:none}.row,.row:nth-child(odd),.ring,.two{grid-template-columns:minmax(0,1fr)}.row:nth-child(odd) .t{order:0}.three,.six{grid-template-columns:minmax(0,1fr)}.wide img{aspect-ratio:16/10}.hero h1{font-size:19vw}.askbox h1{font-size:15vw}.askbox h1 .ver{display:block;margin:.3em 0 0}.ymd .btn{width:100%;justify-content:center;margin:6px 0 0}.ymd{gap:10px 9px}.ymd label{gap:5px;font-size:18px}.ymd input{font-size:10.4vw}.acts{left:20px;right:12px;gap:8px}.acts .btn,.acts .line{font-size:16px;padding:12px 15px}.hero::after{height:84%}}
+@media(max-width:820px){nav a:not(.go){display:none}.row,.row:nth-child(odd),.ring,.two{grid-template-columns:minmax(0,1fr)}.row:nth-child(odd) .t{order:0}.three,.six{grid-template-columns:minmax(0,1fr)}.wide img{aspect-ratio:16/10}.ymd .btn{width:100%;justify-content:center;margin:6px 0 0}.ymd{gap:10px 9px}.sbox h1{font-size:17vw}#sc{bottom:auto;top:74px}.two2 .btn,.two2 .line{padding:13px 18px;font-size:17px}.ymd label{gap:5px;font-size:18px}.ymd input{font-size:10.4vw}.acts{left:20px;right:12px;gap:8px}.acts .btn,.acts .line{font-size:16px;padding:12px 15px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
-<body>
-<nav><div class="in"><b>星艦•永劫歸航</b><a href="#beta">β 新東西</a><a href="#alpha">α</a><a href="#play">玩什麼</a><a href="#prologue">序章</a><a href="#keys">操作</a><a class="go" href="#get">下載</a></div></nav>
+<body class="atop">
+<nav class="top"><div class="in"><b>星艦•永劫歸航</b><a href="#gamma">γ 新東西</a><a href="#beta">β 生辰</a><a href="#alpha">α</a><a href="#play">玩什麼</a><a href="#prologue">序章</a><a href="#keys">操作</a><a class="go" href="#get">下載</a></div></nav>
 
-<header class="born" id="born">
+<header class="shore" id="shore" tabindex="-1">
+<canvas id="sh" role="img" aria-label="一個黑洞，前面浮著一顆玻璃骰子，1 朝著你。過幾秒，有人從畫面裡面敲玻璃，伸進來一個左右相反的游標，把 1 推成 6"></canvas><canvas id="so" aria-hidden="true"></canvas>
+<div class="in sbox">
+<h1 data-ink data-sh="1"><small>星艦　STARSHIP KALPA</small>永劫歸航<span class="ver">version. <b>γ</b></span></h1>
+<p class="q" id="sq" data-ink data-sh="1">先別動滑鼠。看那顆骰子。</p>
+<div class="two2"><button class="btn" id="sg" type="button" data-ink>進去看是誰</button><a class="line" data-ink href="https://github.com/Salmon-AIGC/StarshipKalpa/releases/download/v2.2/StarshipKalpa.exe">直接下載遊戲</a></div>
+</div>
+<p id="st" aria-hidden="true"></p><p id="sc" aria-hidden="true"></p>
+<button id="sx" type="button" aria-label="離開，回到網頁">✕</button><p id="sl" class="sr" aria-live="polite"></p>
+</header>
+<div class="pitch"><div class="in"><p>在 Windows 上擲骰子、開船回家的單人遊戲。敲玻璃的那個人，遊戲裡也有。</p><a class="btn" href="https://github.com/Salmon-AIGC/StarshipKalpa/releases/download/v2.2/StarshipKalpa.exe">免費下載 <small>Windows 10／11・635 MB・雙擊就能玩</small></a></div></div>
+
+<main>
+<section class="alpha" id="gamma">
+<div class="in">
+<h2>γ：有人在敲玻璃</h2>
+<div class="greek" role="img" aria-label="左邊是序章，0.1 到 0.9；接著是二十四個希臘字母，α、β、γ 亮著，γ 最大，其他還沒開始"><span class="pro"><i><s></s><s></s><s></s><s></s><s></s><s></s><s></s><s></s><s></s></i>序章 0.1～0.9</span><a class="was" href="#alpha" aria-hidden="true" tabindex="-1">α</a><a class="was" href="#beta" aria-hidden="true" tabindex="-1">β</a><b>γ</b><span class="rest"><u>δ</u><u>ε</u><u>ζ</u><u>η</u><u>θ</u><u>ι</u><u>κ</u><u>λ</u><u>μ</u><u>ν</u><u>ξ</u><u>ο</u><u>π</u><u>ρ</u><u>σ</u><u>τ</u><u>υ</u><u>φ</u><u>χ</u><u>ψ</u><u>ω</u></span></div>
+<div class="say"><p><strong>第一次玩就會遇到。</strong>飛沒幾手，畫面裡面有人敲玻璃，伸進來一個游標，動了你的骰子。你的滑鼠根本沒動。</p>
+<p><strong>不會玩的人也看得懂。</strong>找個人站在你後面。</p></div>
+</div>
+<figure class="full in"><video id="vg" controls playsinline preload="none" poster="img/g_knock.jpg" aria-label="有聲音的實機影片：玩到一半有人敲玻璃，第二個游標進來把骰子從 1 推成 6；後來船掉進黑洞，看到剛剛玩過的每一刻"><source src="img/g_full.mp4" type="video/mp4"></video><figcaption>實機畫面，有聲音。想自己遇到的話，看到黑洞就停。</figcaption></figure>
+<div class="in">
+<div class="row"><img src="img/g_push.jpg" width="1600" height="900" alt="畫面整個暗下來，只有一個發光、左右相反的游標，把一顆骰子從 1 推成 6" loading="lazy"><div class="t"><h3>敲兩下，有人進來</h3><p>時間停住，只有那個游標會動。它把你的 1 推成 6，看看你，就走了。</p></div></div>
+<div class="row"><img src="img/g_tower.jpg" width="1600" height="900" alt="黑洞裡面是一座往下看不到底的圓塔，牆上一格一格都是剛剛玩過的畫面" loading="lazy"><div class="t"><h3>黑洞裡，是你剛剛玩的樣子</h3><p>不是做好的動畫。牆上每一格都是你這一趟真的飛過的畫面，只留在你的電腦裡，不會傳出去。</p></div></div>
+<div class="row"><img src="img/g_borrow.jpg" width="1600" height="900" alt="玻璃上有一圈一圈的漣漪，一顆骰子的點數正在往上加" loading="lazy"><div class="t"><h3>然後，換你敲</h3><p>點數不夠，就敲玻璃，跟以後的自己借。前面會多一個黑洞，掉進去還。沒還的話，那一次就沒有人來。</p></div></div>
+</div>
+</section>
+
+<section class="alpha" id="beta">
+<div class="in">
+<h2>β：天，是可以轉的</h2>
+<div class="say"><p><strong>生辰。</strong>輸入你的生日，看那一刻的光今晚走到哪一顆星。遊戲裡，司辰也會問。</p>
+<p><strong>斗轉。</strong>按住天空轉一下，前面十二顆星全部換位子。骰子不變，星變了。</p></div>
+</div>
+<div class="born" id="born">
 <canvas id="sky" role="img" aria-label="真的星空：月亮照你輸入的那一天出現，底下是母星的夜晚"></canvas><canvas id="ink" aria-hidden="true"></canvas>
 <div class="in askbox">
-<h1><small>星艦　STARSHIP KALPA</small>永劫歸航<span class="ver">version. <b>β</b></span></h1>
 <form id="bf" autocomplete="off" novalidate>
 <p class="q" id="bq">你是哪一天來的？</p>
 <div class="ymd" role="group" aria-labelledby="bq"><label><input id="by" inputmode="numeric" maxlength="4" placeholder="1998" aria-label="西元年"><span>年</span></label><label><input id="bm" inputmode="numeric" maxlength="2" placeholder="7" aria-label="月"><span>月</span></label><label><input id="bd" inputmode="numeric" maxlength="2" placeholder="14" aria-label="日"><span>日</span></label><button class="btn" type="submit">看光走出去</button></div>
@@ -136,16 +173,6 @@ html.flying{overflow:hidden}.sr{position:absolute;width:1px;height:1px;overflow:
 <div class="acts" id="ba"><button class="btn" id="bs" type="button">存成一張圖</button><button class="line" id="ba2" type="button">換一天</button><button class="line" id="ba3" type="button">下載遊戲</button></div>
 <button id="bx" type="button" aria-label="關掉，回到網頁">✕</button>
 <p id="bl" class="sr" aria-live="polite"></p>
-</header>
-<div class="pitch"><div class="in"><p>在 Windows 上擲骰子、開船回家的單人遊戲。上面那道光，遊戲裡也有。</p><a class="btn" href="https://github.com/Salmon-AIGC/StarshipKalpa/releases/download/v2.1/StarshipKalpa.exe">免費下載 <small>Windows 10／11・632 MB・雙擊就能玩</small></a></div></div>
-
-<main>
-<section class="alpha" id="beta">
-<div class="in">
-<h2>β：天，是可以轉的</h2>
-<div class="greek" role="img" aria-label="左邊是序章，0.1 到 0.9；接著是二十四個希臘字母，α 和 β 亮著，β 最大，其他還沒開始"><span class="pro"><i><s></s><s></s><s></s><s></s><s></s><s></s><s></s><s></s><s></s></i>序章 0.1～0.9</span><a class="was" href="#alpha" aria-hidden="true" tabindex="-1">α</a><b>β</b><span class="rest"><u>γ</u><u>δ</u><u>ε</u><u>ζ</u><u>η</u><u>θ</u><u>ι</u><u>κ</u><u>λ</u><u>μ</u><u>ν</u><u>ξ</u><u>ο</u><u>π</u><u>ρ</u><u>σ</u><u>τ</u><u>υ</u><u>φ</u><u>χ</u><u>ψ</u><u>ω</u></span></div>
-<div class="say"><p><strong>生辰。</strong>遊戲裡，司辰也會問你是哪一天來的。你撥三個銅環，光就出發。</p>
-<p><strong>斗轉。</strong>按住天空轉一下，前面十二顆星全部換位子。骰子不變，星變了。</p></div>
 </div>
 <figure class="full in"><video id="vb" controls playsinline preload="none" poster="img/b_end.jpg" aria-label="有聲音的實機影片：撥動三個銅環選一天，光從母星出發，走到織女一；接著在遊戲裡轉動整片天空"><source src="img/b_full.mp4" type="video/mp4"></video><figcaption>實機畫面，有聲音。</figcaption></figure>
 <div class="in">
@@ -304,12 +331,12 @@ html.flying{overflow:hidden}.sr{position:absolute;width:1px;height:1px;overflow:
 <section class="in two" style="padding-bottom:clamp(60px,9vw,130px)">
 <div id="keys"><h2>操作</h2>
 <table><thead><tr><th>動作</th><th>鍵盤滑鼠</th><th>手把</th></tr></thead><tbody>
-<tr><td>選晶</td><td>1～5，或直接點</td><td>左右選，A 確定</td></tr><tr><td>躍遷</td><td>空白鍵</td><td>X</td></tr><tr><td>重鑄</td><td>R</td><td>B</td></tr><tr><td>工坊</td><td>Tab</td><td>Y</td></tr><tr><td>點火</td><td>F</td><td>RB</td></tr><tr><td>斗轉</td><td>Q，再用滾輪、左右鍵或拖天空</td><td>十字鍵下，再按左右</td></tr><tr><td>倒帶</td><td>Z，按住一直倒</td><td>LB</td></tr><tr><td>天擲</td><td>T</td><td>按左搖桿</td></tr><tr><td>界外</td><td>G，按住滑鼠甩</td><td>按右搖桿，按住 A 甩</td></tr><tr><td>入骰</td><td>E，選剛好一顆晶</td><td>十字鍵上</td></tr><tr><td>地圖</td><td>M，滾輪縮放</td><td>Back，扳機縮放</td></tr><tr><td>暫停</td><td>Esc</td><td>Start</td></tr><tr><td>全螢幕</td><td>F11</td><td></td></tr></tbody></table>
+<tr><td>選晶</td><td>1～5，或直接點</td><td>左右選，A 確定</td></tr><tr><td>躍遷</td><td>空白鍵</td><td>X</td></tr><tr><td>重鑄</td><td>R</td><td>B</td></tr><tr><td>工坊</td><td>Tab</td><td>Y</td></tr><tr><td>點火</td><td>F</td><td>RB</td></tr><tr><td>斗轉</td><td>Q，再用滾輪、左右鍵或拖天空</td><td>十字鍵下，再按左右</td></tr><tr><td>敲玻璃</td><td>先選一顆晶，按 C，再點幾下</td><td>LT，再按 A</td></tr><tr><td>倒帶</td><td>Z，按住一直倒</td><td>LB</td></tr><tr><td>天擲</td><td>T</td><td>按左搖桿</td></tr><tr><td>界外</td><td>G，按住滑鼠甩</td><td>按右搖桿，按住 A 甩</td></tr><tr><td>入骰</td><td>E，選剛好一顆晶</td><td>十字鍵上</td></tr><tr><td>地圖</td><td>M，滾輪縮放</td><td>Back，扳機縮放</td></tr><tr><td>暫停</td><td>Esc</td><td>Start</td></tr><tr><td>全螢幕</td><td>F11</td><td></td></tr></tbody></table>
 <p style="margin-top:1em">第一次飛，領航的司辰會一步一步教。</p></div>
 <div id="get"><h2>下載</h2>
-<ol><li>下載 <b>StarshipKalpa.exe</b>（632 MB），直接雙擊。不用安裝，不用連網路。</li><li>Windows 可能跳出「Windows 已保護您的電腦」，因為遊戲沒有買數位簽章。確定檔案是從這裡下載的，再按「其他資訊」、「仍要執行」。</li></ol>
-<a class="btn" href="https://github.com/Salmon-AIGC/StarshipKalpa/releases/download/v2.1/StarshipKalpa.exe">免費下載 version. β</a>
-<p style="margin-top:.8em">檔案編號是 v2.1。</p>
+<ol><li>下載 <b>StarshipKalpa.exe</b>（635 MB），直接雙擊。不用安裝，不用連網路。</li><li>Windows 可能跳出「Windows 已保護您的電腦」，因為遊戲沒有買數位簽章。確定檔案是從這裡下載的，再按「其他資訊」、「仍要執行」。</li></ol>
+<a class="btn" href="https://github.com/Salmon-AIGC/StarshipKalpa/releases/download/v2.2/StarshipKalpa.exe">免費下載 version. γ</a>
+<p style="margin-top:.8em">檔案編號是 v2.2。</p>
 <p style="margin-top:1.2em">需要 64 位元的 Windows 10 或 11、支援 Vulkan 的顯示卡、8 GB 記憶體。目前只在一台 Intel 內建顯示卡的筆電上測過。遇到問題請<a href="https://github.com/Salmon-AIGC/StarshipKalpa/issues">開一個 issue</a>，附上顯示卡型號。</p>
 <p>畫面有強光和閃爍，對閃光敏感的人請先問過醫師。開場點下去的那一刻會很亮，點完可以先把視線移開兩秒；進遊戲後到設定關掉「畫面震動」，之後的閃光都會變弱。</p></div>
 </section>
@@ -347,6 +374,8 @@ document.getElementById('sing').onclick=sing;cv.onclick=sing;draw();
 if(!still)new IntersectionObserver((es,ob)=>{if(es[0].isIntersecting&&!seen){seen=true;ob.disconnect();start(.1)}},{threshold:.35}).observe(cv)
 })()
 </script>
+<script>new IntersectionObserver(e=>document.body.classList.toggle('atop',e.at(-1).intersectionRatio>.86),{threshold:[.8,.86,.9,1]}).observe(document.getElementById('shore'))</script>
+<script src="shore.js"></script>
 <script src="born.js"></script>
 </body>
 </html>
