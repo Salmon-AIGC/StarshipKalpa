@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>星艦•永劫歸航｜免費下載 Windows 版</title>
-<meta name="description" content="擲出躍遷晶，把沿路的星收進船裡，用所剩不多的燃料飛回家。有一顆骰子在閃，裡面有人。免費，Windows 10／11，下載後雙擊就能玩。">
-<meta property="og:title" content="星艦•永劫歸航">
-<meta property="og:description" content="用所剩不多的燃料，飛回家。免費的 Windows 單人太空遊戲。">
+<title>星艦•永劫歸航 version. α｜免費下載 Windows 版</title>
+<meta name="description" content="新篇章開始。打開遊戲只有一個點，點一下，看宇宙長出來，再開著快沒燃料的船回家。免費，Windows 10／11，下載後雙擊就能玩。">
+<meta property="og:title" content="星艦•永劫歸航 version. α">
+<meta property="og:description" content="新篇章，從第 0 秒開始。免費的 Windows 單人太空遊戲。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://salmon-aigc.github.io/StarshipKalpa/">
-<meta property="og:image" content="https://salmon-aigc.github.io/StarshipKalpa/img/og.jpg">
+<meta property="og:image" content="https://salmon-aigc.github.io/StarshipKalpa/img/og_a.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0a0807">
 <link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@600;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@600;900&family=Noto+Serif:wght@600;900&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#0a0807;--up:#14100d;--bone:#f1e8d4;--dim:#b3a78f;--gold:#e0ae62;--hot:#ff7a4d;--blue:#8fbcff;--line:rgb(224 174 98/.28);--serif:"Noto Serif TC","PMingLiU",serif}
+:root{color-scheme:dark;--bg:#0a0807;--up:#14100d;--bone:#f1e8d4;--dim:#b3a78f;--gold:#e0ae62;--hot:#ff7a4d;--blue:#8fbcff;--line:rgb(224 174 98/.28);--serif:"Noto Serif TC","Noto Serif","PMingLiU",serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px;background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--bone);font:17px/1.75 "Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
@@ -71,20 +71,70 @@ th{color:var(--dim)}thead th{border-top:0;color:var(--gold);font-weight:700}
 ol{margin:0 0 1.4em;padding-left:1.4em;color:var(--dim)}li{margin-bottom:.6em}li b,p b{color:var(--bone)}
 footer{border-top:1px solid var(--line);padding-block:34px 60px;font-size:15px}
 footer p{max-width:60em;margin-bottom:.6em}
+h1 .ver{display:block;margin-top:.34em;font:600 clamp(20px,2.6vw,38px)/1 var(--serif);letter-spacing:.08em;color:var(--gold)}
+h1 .ver b{font-size:2em;font-weight:900;letter-spacing:0;color:var(--bone)}
+.alpha{padding-block:clamp(54px,8vw,120px) clamp(40px,6vw,90px)}
+.greek{display:flex;align-items:center;gap:clamp(16px,2.6vw,40px);margin:clamp(10px,2vw,30px) 0 clamp(28px,4vw,56px);font-family:var(--serif);border-block:1px solid var(--line);padding-block:clamp(14px,2vw,26px)}
+.greek .pro{font:400 16px/1.4 "Noto Sans TC","Microsoft JhengHei",sans-serif;color:var(--dim);white-space:nowrap}
+.greek .pro i{display:flex;gap:9px;margin-bottom:10px;height:26px;align-items:end}
+.greek s{width:2px;height:16px;background:var(--gold);opacity:.6}.greek s:last-child{height:26px;opacity:1}
+.greek>b{font-size:clamp(130px,20vw,300px);font-weight:900;line-height:.86;color:var(--bone);text-shadow:0 0 60px rgb(224 174 98/.55),0 0 14px rgb(255 226 170/.4);transform:translateY(-.06em)}
+.greek .rest{flex:1;display:flex;flex-wrap:wrap;gap:2px clamp(12px,1.5vw,24px);align-items:baseline}
+.greek u{text-decoration:none;font-weight:600;font-size:clamp(20px,2.3vw,34px);color:#6d614d}
+.say{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px clamp(28px,6vw,96px);font-size:19px}
+.say strong{display:block;font:900 clamp(21px,2vw,27px)/1.4 var(--serif);color:var(--bone);margin-bottom:.35em}
+.open>.in>h2+p{font-size:clamp(20px,2vw,26px);color:var(--bone)}
+.row p,.say p{text-wrap:pretty}
+.film{list-style:none;margin:clamp(14px,2vw,30px) 0 clamp(20px,3vw,40px);padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
+.film li{margin:0;position:relative}.film img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.film b{position:absolute;left:clamp(12px,1.6vw,26px);bottom:clamp(8px,1.2vw,18px);font:900 clamp(17px,1.9vw,29px)/1.2 var(--serif);color:#fff;text-shadow:0 1px 3px #000,0 0 18px #000,0 0 18px #000}
+.full{margin:clamp(18px,3vw,40px) 0 0}.full video{width:100%;aspect-ratio:16/9;background:#000}.full figcaption{padding-top:10px;color:var(--dim);max-width:40em}
+.pre{padding-block:clamp(50px,8vw,120px) clamp(30px,4vw,56px);border-top:1px solid var(--line)}
+nav.toc{position:static;background:none;border:0;display:flex;flex-wrap:wrap;gap:0 clamp(16px,2.4vw,38px);margin-top:.6em}
+nav.toc a{padding:10px 0;font:900 clamp(20px,2vw,27px)/1.3 var(--serif);color:var(--gold);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:7px;text-decoration-color:var(--line)}
+@media(max-width:820px){.greek{flex-wrap:wrap}.greek .rest{flex-basis:100%}.say{grid-template-columns:minmax(0,1fr)}.film{grid-template-columns:repeat(2,minmax(0,1fr))}nav.toc a:not(.go){display:block}}
 @media(max-width:820px){nav a:not(.go){display:none}.row,.row:nth-child(odd),.ring,.two{grid-template-columns:minmax(0,1fr)}.row:nth-child(odd) .t{order:0}.three,.six{grid-template-columns:minmax(0,1fr)}.wide img{aspect-ratio:16/10}h1{font-size:19vw}.hero::after{height:84%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav><div class="in"><b>星艦•永劫歸航</b><a href="#play">玩什麼</a><a href="#mote">芥子</a><a href="#outside">界外</a><a href="#palm">掌中</a><a href="#rewind">逆行</a><a href="#fire">劫火</a><a href="#map">地圖</a><a href="#kun">鯤</a><a href="#echo">回光</a><a href="#keys">操作</a><a class="go" href="#get">下載</a></div></nav>
+<nav><div class="in"><b>星艦•永劫歸航</b><a href="#alpha">新篇章</a><a href="#play">玩什麼</a><a href="#prologue">序章</a><a href="#keys">操作</a><a class="go" href="#get">下載</a></div></nav>
 
 <header class="hero">
-<video id="reel" autoplay muted loop playsinline poster="img/hero.jpg" aria-label="實機畫面：骰子上有一點在閃，鏡頭鑽進那一點，裡面是玻璃牆和無限重複的金色太陽；一隻巨大的手把骰子拿起來丟出去，整個宇宙跟著翻；最後鏡頭一層一層往更小的骰子裡掉"><source src="img/reel.mp4" type="video/mp4"></video>
-<div class="in"><div><h1><small>星艦　STARSHIP KALPA</small>永劫歸航</h1><p>用所剩不多的燃料，飛回家。</p></div>
-<a class="btn" href="https://github.com/Salmon-AIGC/StarshipKalpa/releases/download/v0.9.0/StarshipKalpa.exe">免費下載 <small>Windows 10／11・566 MB・雙擊就能玩</small></a></div>
+<video id="reel" autoplay muted loop playsinline poster="img/a_hero.jpg" aria-label="實機畫面，一鏡到底：黑畫面上的一個點爆開，變成宇宙最早的火，冷下來之後星星一顆顆亮起，長成一張網；鏡頭衝進銀河，貼著太陽表面飛過，一艘船從頭頂上過去，停在太陽前面"><source src="img/a_open.mp4" type="video/mp4"></video>
+<div class="in"><div><h1><small>星艦　STARSHIP KALPA</small>永劫歸航<span class="ver">version. <b>α</b></span></h1><p>新篇章，從第 0 秒開始。</p></div>
+<a class="btn" href="https://github.com/Salmon-AIGC/StarshipKalpa/releases/download/v2.0/StarshipKalpa.exe">免費下載 <small>Windows 10／11・577 MB・雙擊就能玩</small></a></div>
 </header>
 
 <main>
+<section class="alpha" id="alpha">
+<div class="in">
+<h2>α 是第一個字母</h2>
+<div class="greek" role="img" aria-label="左邊是序章，0.1 到 0.9；接著是二十四個希臘字母，只有第一個 α 亮著，其他還沒開始"><span class="pro"><i><s></s><s></s><s></s><s></s><s></s><s></s><s></s><s></s><s></s></i>序章 0.1～0.9</span><b>α</b><span class="rest"><u>β</u><u>γ</u><u>δ</u><u>ε</u><u>ζ</u><u>η</u><u>θ</u><u>ι</u><u>κ</u><u>λ</u><u>μ</u><u>ν</u><u>ξ</u><u>ο</u><u>π</u><u>ρ</u><u>σ</u><u>τ</u><u>υ</u><u>φ</u><u>χ</u><u>ψ</u><u>ω</u></span></div>
+<div class="say"><p><strong>0.1 到 0.9 是序章，新篇章從這裡開始。</strong>往後每一章用一個希臘字母，α 排第一。</p>
+<p><strong>它不是測試版。</strong>整個遊戲都在裡面，從第一秒可以玩到最後。序章的存檔也接得上。</p></div>
+</div>
+</section>
+
+<section class="open">
+<div class="in"><h2>打開遊戲，只有一個點</h2><p>點一下。</p></div>
+<ol class="film">
+<li><img src="img/a0.jpg" width="1280" height="720" alt="整個畫面都是火，中間亮得發白" loading="lazy"><b>第 0 秒</b></li>
+<li><img src="img/a1.jpg" width="1280" height="720" alt="火定住了，變成一片深淺不一的橘色斑點" loading="lazy"><b>第 38 萬年</b></li>
+<li><img src="img/a2.jpg" width="1280" height="720" alt="幾十萬顆星聚成一條一條的線，像一張網" loading="lazy"><b>第 30 億年</b></li>
+<li><img src="img/a3.jpg" width="1280" height="720" alt="一個很大的螺旋星系，旁邊散著許多小星系" loading="lazy"><b>第 138 億年</b></li>
+<li><img src="img/a4.jpg" width="1280" height="720" alt="貼著太陽表面飛，火焰拉成一圈一圈的拱門" loading="lazy"><b>昨天</b></li>
+<li><img src="img/a5.jpg" width="1280" height="720" alt="一艘有巨大圓環的船從頭頂上飛過去，前面是太陽" loading="lazy"><b>今天早上</b></li>
+</ol>
+<div class="in"><p>然後，你就坐在船上了。中間沒有切過畫面。</p>
+<figure class="full"><video controls playsinline preload="none" poster="img/a_title.jpg" aria-label="有聲音的實機影片：從一個點開始的宇宙誕生、標題，接著飛頭幾手，有東西遮住前面的星，船衝進星門，另一邊有一條巨大的鯤"><source src="img/a_full.mp4" type="video/mp4"></video><figcaption>開場和頭幾分鐘，有聲音。後半段會看到遊戲裡的東西，想自己遇到的話，看到標題就停。</figcaption></figure>
+</div>
+<div class="in" style="padding-bottom:clamp(40px,6vw,90px)">
+<div class="row"><img src="img/a_first.jpg" width="1600" height="900" alt="第一手：長庚號、前面的一串星、三顆骰子，畫面上沒有別的東西" loading="lazy"><div class="t"><h3>不用先讀說明</h3><p>一開始只有船、星星和三顆骰子。要用到什麼，什麼才出現。</p></div></div>
+<div class="row"><img src="img/a_thru.jpg" width="1600" height="900" alt="長庚號正對著星門飛進去，門裡是一整片旋轉的光" loading="lazy"><div class="t"><h3>星門，現在是飛進去的</h3><p>付了光，門就打開。船先進去，你跟在後面。</p></div></div>
+</div>
+</section>
+
 <section class="sec in" id="play">
 <h2>擲出去的點數，就是你能飛多遠</h2>
 <div class="row"><img src="img/echo.jpg" width="1600" height="900" alt="第一星域餘燼帶：長庚號停在一顆金色的星旁邊，前面的星排成一條往左彎的航道" loading="lazy"><div class="t"><h3>選幾顆，飛幾光年</h3><p>沿路的星全部收成光。一顆一顆飛，省燃料。疊起來飛會共鳴，光翻好幾倍，也燒得快。</p></div></div>
@@ -92,10 +142,16 @@ footer p{max-width:60em;margin-bottom:.6em}
 <div class="row"><img src="img/meet.jpg" width="1600" height="900" alt="訊號處遇到另一艘船，畫面上有幾個選擇" loading="lazy"><div class="t"><h3>有人在喊你</h3><p>停在訊號上，會遇到別的船。有的要燃料，有的給燃料。你給過的，後來都算數。</p></div></div>
 </section>
 
+<section class="in pre" id="prologue">
+<h2>序章</h2>
+<p>0.1 到 0.9 版寫下的東西，都在 version. α 裡面。</p>
+<nav class="toc" aria-label="序章目錄"><a href="#mote">芥子</a><a href="#outside">界外</a><a href="#palm">掌中</a><a href="#rewind">逆行</a><a href="#fire">劫火</a><a href="#map">大千</a><a href="#kun">鯤</a><a href="#echo">回光</a></nav>
+</section>
+
 <section id="mote">
-<div class="wide"><img src="img/in_dive.jpg" width="1600" height="900" alt="一顆玻璃骰子的近照，上面的一點變成圓洞，洞裡看得到另一個掛滿金色太陽的宇宙" loading="lazy"></div>
+<div class="wide"><video muted loop playsinline controls preload="none" poster="img/in_dive.jpg" style="width:100%;aspect-ratio:16/9;object-fit:cover" aria-label="實機畫面：骰子上有一點在閃，鏡頭鑽進那一點，裡面是玻璃牆和無限重複的金色太陽；一隻巨大的手把骰子拿起來丟出去，整個宇宙跟著翻；最後鏡頭一層一層往更小的骰子裡掉"><source src="img/mote.mp4" type="video/mp4"></video></div>
 <div class="sec in" style="padding-top:clamp(30px,4vw,60px)">
-<h2>0.9 版《芥子》：骰子裡一直有人</h2>
+<h2>芥子：骰子裡一直有人</h2>
 <p>有一顆骰子，上面的一點自己在閃。三短，一長。司辰看了很久，說那是字：別再擲了。</p>
 <div class="row"><img src="img/in_suns.jpg" width="1600" height="900" alt="骰子的裡面：玻璃牆互相反射，金色的太陽和金框一直重複到看不見的遠方，長庚號飛在中間" loading="lazy"><div class="t"><h3>點，是他們的太陽</h3><p>鑽進去，裡面是一整個宇宙。每次你擲骰子，他們的天就翻一次。</p></div></div>
 <div class="row"><img src="img/in_hand.jpg" width="1600" height="900" alt="從骰子裡面往外看，一隻比山還大的手把整顆骰子托了起來" loading="lazy"><div class="t"><h3>那隻手，是你的</h3><p>這次換你在裡面。手伸過來，把整個世界拿起來，丟出去。</p></div></div>
@@ -106,7 +162,7 @@ footer p{max-width:60em;margin-bottom:.6em}
 <section id="outside">
 <div class="wide"><img src="img/out_crack.jpg" width="1600" height="900" alt="飛行畫面上蓋著一片蛛網一樣的玻璃裂縫，裂縫後面是帶環的巨行星和長庚號" loading="lazy"></div>
 <div class="sec in" style="padding-top:clamp(30px,4vw,60px)">
-<h2>0.8 版《界外》：玻璃上有一道裂縫</h2>
+<h2>界外：玻璃上有一道裂縫</h2>
 <p>鏡頭在動，它不動。它不在天上，在你那一邊。</p>
 <div class="row"><img src="img/out_ship.jpg" width="1600" height="900" alt="遊戲畫面碎成幾十片玻璃散在電腦桌面上，長庚號從破洞裡飛出來，影子落在桌布上" loading="lazy"><div class="t"><h3>撞過去</h3><p>螢幕會破，船會飛出去。外面是你自己的桌面。</p></div></div>
 <video muted loop playsinline controls preload="none" poster="img/out_hand.jpg" style="width:100%;aspect-ratio:16/9;object-fit:cover;margin:clamp(20px,3vw,44px) 0" aria-label="實機畫面：螢幕的玻璃裂開、碎掉，船從破洞飛到電腦桌面上；一隻手的影子抓起三顆骰子甩出去，碎片再一片一片飛回去拼好"><source src="img/outside.mp4" type="video/mp4"></video>
@@ -119,7 +175,7 @@ footer p{max-width:60em;margin-bottom:.6em}
 <section id="palm">
 <div class="wide"><video muted loop playsinline controls preload="none" poster="img/pillars.jpg" style="width:100%;aspect-ratio:16/9;object-fit:cover" aria-label="實機畫面：船飛到路的盡頭，前面是五根刻滿紋路的石柱；一顆巨大的石頭骰子從天上落下來，在航道上一格一格滾過去，把星星壓碎成光"><source src="img/palm.mp4" type="video/mp4"></video></div>
 <div class="sec in" style="padding-top:clamp(30px,4vw,60px)">
-<h2>0.7 版《掌中》：路飛到一半，沒了</h2>
+<h2>掌中：路飛到一半，沒了</h2>
 <p>前面沒有星，只有五根柱子，撐著天。旁邊有人立了一塊牌子：盡頭，請迴轉。</p>
 <div class="row"><img src="img/carve.jpg" width="1600" height="900" alt="石柱的近照：長庚號用一道光在石頭上刻出直排的字，到此一遊" loading="lazy"><div class="t"><h3>到此一遊</h3><p>來都來了，刻個字吧。下一趟再來，它還在。</p></div></div>
 <div class="row"><img src="img/cast.jpg" width="1600" height="900" alt="一顆比星星大很多的石頭骰子壓在航道上，點數是一個一個挖出來的洞，旁邊的星很小" loading="lazy"><div class="t"><h3>按 T，換祂擲</h3><p>把晶交出去，一顆一光年寬的骰子會從天上落下來。滾過的星全部碎成光。</p></div></div>
@@ -130,7 +186,7 @@ footer p{max-width:60em;margin-bottom:.6em}
 <section id="rewind">
 <div class="wide"><video muted loop playsinline controls preload="none" poster="img/rewind.jpg" style="width:100%;aspect-ratio:16/9;object-fit:cover" aria-label="實機畫面：一串星在船後面連著爆開，然後整段倒著播，爆炸縮回去，星星亮回來，天上的星拖成一圈一圈的星軌"><source src="img/rewind.mp4" type="video/mp4"></video></div>
 <div class="sec in" style="padding-top:clamp(30px,4vw,60px)">
-<h2>0.6 版《逆行》：按 Z，倒回去再拍一次</h2>
+<h2>逆行：按 Z，倒回去再拍一次</h2>
 <p>船倒著飛，星星一顆一顆亮回來，配樂也倒著放。光也一點一點還回去。</p>
 <div class="row"><img src="img/unnova.jpg" width="1600" height="900" alt="爆炸正在往回縮：一團火和一圈發光的環，後面是一圈一圈的星軌，船在左邊倒著飛" loading="lazy"><div class="t"><h3>爆炸也倒得回來</h3><p>縮回去之後，燒掉的星都在。你可以再點一次。</p></div></div>
 <div class="row"><img src="img/undone.jpg" width="1600" height="900" alt="飛行畫面：前面一顆星旁邊停著一艘灰白色的船，寫著沒有發生的你" loading="lazy"><div class="t"><h3>沒有發生的你</h3><p>原本停下的地方，留著一艘負片的船。倒過的那一段拍了兩次，星光也多一倍。</p></div></div>
@@ -141,7 +197,7 @@ footer p{max-width:60em;margin-bottom:.6em}
 <section id="fire">
 <div class="wide"><video muted loop playsinline controls preload="none" poster="img/nova.jpg" style="width:100%;aspect-ratio:16/9;object-fit:cover" aria-label="實機畫面：一顆紅色的星在船後面爆開，火一顆接一顆追上來；整個星域燒光之後變成一張白紙，在紙上種下四顆星，夜從星裡滲出來"><source src="img/fire.mp4" type="video/mp4"></video></div>
 <div class="sec in" style="padding-top:clamp(30px,4vw,60px)">
-<h2>0.5 版《劫火》：點一把火，然後快走</h2>
+<h2>劫火：點一把火，然後快走</h2>
 <p>停在一顆老掉的星上，把爐子裡的熱倒進去。它撐不過下一手。旁邊的老星會跟著爆，一顆接一顆。</p>
 <div class="row"><img src="img/fuse.jpg" width="1600" height="900" alt="躍遷之前的預覽：會爆的星套著橘色的圈，上方的尺畫出火會燒到哪裡，寫著爆四顆" loading="lazy"><div class="t"><h3>火會推著你走</h3><p>爆炸追上你的船，就帶你一段，不燒燃料。會爆幾顆、燒到哪、會不會燒掉補給站，飛之前全部畫給你看。</p></div></div>
 <div class="row"><img src="img/blank.jpg" width="1600" height="900" alt="一張白紙，中間一筆墨圓和一艘墨色的船，圓上滴了紅、黃、藍的顏料，右邊寫著空劫" loading="lazy"><div class="t"><h3>燒到門，就什麼都沒有了</h3><p>門沒了，不用付錢。只剩一張白紙，和你手上的晶。把星一顆一顆種回去。</p></div></div>
@@ -152,7 +208,7 @@ footer p{max-width:60em;margin-bottom:.6em}
 <section id="map">
 <div class="wide"><video muted loop playsinline controls preload="none" poster="img/universe.jpg" style="width:100%;aspect-ratio:16/9;object-fit:cover" aria-label="實機畫面：鏡頭從一艘船一路往後退，經過航道、七個星域、銀河、星系群、宇宙網，最後看到整個宇宙"><source src="img/map.mp4" type="video/mp4"></video></div>
 <div class="sec in" style="padding-top:clamp(30px,4vw,60px)">
-<h2>0.4 版《大千》：按 M，一路退到整個宇宙</h2>
+<h2>大千：按 M，一路退到整個宇宙</h2>
 <p>從你的船開始，中間不切畫面。航道、七個星域、銀河、星系群、宇宙網。外面還有什麼，地圖上寫「尚無資料」，要自己飛出來。</p>
 <div class="row"><img src="img/galaxy.jpg" width="1600" height="900" alt="銀河的旋臂上標著銀河中心，打開的卡片寫著 4.4 分和兩則評論" loading="lazy"><div class="t"><h3>每個地方都有評論</h3><p>銀河中心 4.4 分：「太亮了。帶墨鏡。」無聲海 4.6 分，第一則評論是空白的。</p></div></div>
 <div class="row"><img src="img/roads.jpg" width="1600" height="900" alt="地圖上兩個星域之間亮著三條路，左邊寫著每條路的長度、過路費、補給站和星光" loading="lazy"><div class="t"><h3>下一段，怎麼走</h3><p>過了星門，路不再只有一條。快速道路短，但是貴。施工中的亂流多，超巨星也多。舊路上，都是以前的你。</p></div></div>
@@ -163,7 +219,7 @@ footer p{max-width:60em;margin-bottom:.6em}
 <section id="kun">
 <div class="wide"><video muted loop playsinline controls preload="none" poster="img/kun.jpg" style="width:100%;aspect-ratio:16/9;object-fit:cover" aria-label="實機畫面：一條比畫面還大的鯤浮在船的旁邊，載著船往前，睜開眼睛看著船"><source src="img/kun.mp4" type="video/mp4"></video></div>
 <div class="sec in" style="padding-top:clamp(30px,4vw,60px)">
-<h2>0.3 版《鯤》：這條航道上，不只有船</h2>
+<h2>鯤：這條航道上，不只有船</h2>
 <p>牠從你的船底下浮上來，整隻游過去，要好幾秒。然後就在旁邊，跟你一起往前。</p>
 <div class="row"><img src="img/ride.jpg" width="1600" height="900" alt="小小的長庚號停在鯤的背上，被載著往前" loading="lazy"><div class="t"><h3>停在牠背上</h3><p>牠載你一段，沿路的光照收，不燒燃料。牠下一手要游多遠，會先讓你看到。</p></div></div>
 <div class="row"><img src="img/eye.jpg" width="1600" height="900" alt="鯤的眼睛比船還大，瞳孔裡映著一圈光" loading="lazy"><div class="t"><h3>停在牠眼睛旁邊</h3><p>牠會看你。你可以分牠一半的光，可以不打擾，也可以等牠張開嘴。</p></div></div>
@@ -203,10 +259,11 @@ footer p{max-width:60em;margin-bottom:.6em}
 <tr><td>選晶</td><td>1～5，或直接點</td><td>左右選，A 確定</td></tr><tr><td>躍遷</td><td>空白鍵</td><td>X</td></tr><tr><td>重鑄</td><td>R</td><td>B</td></tr><tr><td>工坊</td><td>Tab</td><td>Y</td></tr><tr><td>點火</td><td>F</td><td>RB</td></tr><tr><td>倒帶</td><td>Z，按住一直倒</td><td>LB</td></tr><tr><td>天擲</td><td>T</td><td>按左搖桿</td></tr><tr><td>界外</td><td>G，按住滑鼠甩</td><td>按右搖桿，按住 A 甩</td></tr><tr><td>入骰</td><td>E，選剛好一顆晶</td><td>十字鍵上</td></tr><tr><td>地圖</td><td>M，滾輪縮放</td><td>Back，扳機縮放</td></tr><tr><td>暫停</td><td>Esc</td><td>Start</td></tr><tr><td>全螢幕</td><td>F11</td><td></td></tr></tbody></table>
 <p style="margin-top:1em">第一次飛，領航的司辰會一步一步教。</p></div>
 <div id="get"><h2>下載</h2>
-<ol><li>下載 <b>StarshipKalpa.exe</b>（566 MB），直接雙擊。不用安裝，不用連網路。</li><li>Windows 可能跳出「Windows 已保護您的電腦」，因為遊戲沒有買數位簽章。確定檔案是從這裡下載的，再按「其他資訊」、「仍要執行」。</li></ol>
-<a class="btn" href="https://github.com/Salmon-AIGC/StarshipKalpa/releases/download/v0.9.0/StarshipKalpa.exe">免費下載 0.9 版</a>
+<ol><li>下載 <b>StarshipKalpa.exe</b>（577 MB），直接雙擊。不用安裝，不用連網路。</li><li>Windows 可能跳出「Windows 已保護您的電腦」，因為遊戲沒有買數位簽章。確定檔案是從這裡下載的，再按「其他資訊」、「仍要執行」。</li></ol>
+<a class="btn" href="https://github.com/Salmon-AIGC/StarshipKalpa/releases/download/v2.0/StarshipKalpa.exe">免費下載 version. α</a>
+<p style="margin-top:.8em">檔案編號是 v2.0。</p>
 <p style="margin-top:1.2em">需要 64 位元的 Windows 10 或 11、支援 Vulkan 的顯示卡、8 GB 記憶體。目前只在一台 Intel 內建顯示卡的筆電上測過。遇到問題請<a href="https://github.com/Salmon-AIGC/StarshipKalpa/issues">開一個 issue</a>，附上顯示卡型號。</p>
-<p>畫面有強光和閃爍，對閃光敏感的人請先問過醫師。設定裡關掉「畫面震動」，爆炸的閃光也會變弱。</p></div>
+<p>畫面有強光和閃爍，對閃光敏感的人請先問過醫師。開場點下去的那一刻會很亮，點完可以先把視線移開兩秒；進遊戲後到設定關掉「畫面震動」，之後的閃光都會變弱。</p></div>
 </section>
 </main>
 
